@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond Work | Aditya Chopra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'firm-navy': '#0f172a',
+                        'firm-gray': '#334155',
+                        'firm-light': '#f8fafc',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-firm-gray antialiased selection:bg-gray-200 selection:text-black">
+
+    <nav class="bg-white/90 backdrop-blur-md border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="font-serif text-2xl font-bold text-firm-navy tracking-tight">
+                        ADITYA CHOPRA
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-12">
+                    <a href="index.html" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition">Profile</a>
+                    <a href="engagements.html" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition">Engagements</a>
+                    <a href="blog.html" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition">Insights</a>
+                    <a href="beyond.html" class="text-sm font-medium text-gray-900 border-b-2 border-black">Beyond Work</a>
+                    <a href="#contact" class="text-sm font-medium text-gray-500 hover:text-gray-900 transition">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-900 p-2">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full">
+            <div class="px-4 pt-4 pb-6 space-y-2 shadow-lg">
+                <a href="index.html" class="block py-2 text-gray-900 font-medium">Profile</a>
+                <a href="engagements.html" class="block py-2 text-gray-900 font-medium">Engagements</a>
+                <a href="blog.html" class="block py-2 text-gray-900 font-medium">Insights</a>
+                <a href="beyond.html" class="block py-2 text-gray-900 font-medium">Beyond Work</a>
+                <a href="#contact" class="block py-2 text-gray-900 font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+
+        <div class="mb-16 border-l-4 border-gray-900 pl-6">
+            <h2 class="text-sm font-bold text-gray-500 uppercase tracking-widest mb-2">Beyond Work</h2>
+            <h1 class="font-serif text-4xl md:text-5xl text-firm-navy leading-tight">What keeps me grounded.</h1>
+        </div>
+
+                
+                <div class="grid grid-cols-1 gap-8 mb-12">
+
+                    <div class="flex gap-4">
+                        <div class="mt-1 w-12 h-0.5 bg-gray-900 flex-shrink-0"></div>
+                        <div>
+                            <h4 class="text-gray-900 font-bold uppercase tracking-wide text-sm mb-2">Cricket</h4>
+                            <p class="text-gray-600 leading-relaxed">
+                                I play league cricket in Bengaluru with Champions Cricket Club, after representing IIT Madras and winning bronze at Schroeter 2025. Cricket keeps me dedicated and disciplined: I turn up for practice and matches every week, however busy work gets. Most of all it has taught me teamwork, how a team bonds, how to communicate clearly under pressure, and how to play my role so the whole team wins. It's also where I find peace amid the chaos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="mt-1 w-12 h-0.5 bg-gray-300 flex-shrink-0"></div>
+                        <div>
+                            <h4 class="text-gray-900 font-bold uppercase tracking-wide text-sm mb-2">Boxing</h4>
+                            <p class="text-gray-600 leading-relaxed">
+                                In late 2025 I trained in boxing at the Indian Army's Army Sports Institute in Pune, alongside Asian Games medallists and Army recruits, while working full-time. Army-style training pushed my fitness and mental toughness, and taught me to keep showing up when it got hard. I had to stop when I moved to Bengaluru, but the discipline stayed with me.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="mt-1 w-12 h-0.5 bg-gray-300 flex-shrink-0"></div>
+                        <div>
+                            <h4 class="text-gray-900 font-bold uppercase tracking-wide text-sm mb-2">Stage</h4>
+                            <p class="text-gray-600 leading-relaxed">
+                                At IIT Madras I acted in stage plays, winning Best Actor at LitSoc 2024 along with gold and silver medals in stage play competitions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+    </main>
+
+    <footer id="contact" class="bg-firm-navy text-white py-16 border-t border-gray-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-start md:items-center">
+            <div>
+                <h2 class="font-serif text-2xl mb-6 md:mb-0">Let's build the future.</h2>
+            </div>
+            <div class="flex gap-6">
+                <a href="mailto:chopraaditya63@gmail.com" class="px-6 py-3 border border-white/20 hover:bg-white hover:text-firm-navy transition duration-300">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-8 border-t border-white/10 text-center md:text-left text-sm text-gray-500 flex flex-col md:flex-row justify-between">
+            <p>&copy; 2026 Aditya Chopra. All rights reserved.</p>
+            <div class="mt-4 md:mt-0 space-x-6">
+                <a href="https://www.linkedin.com/in/chopra-aditya/" target="_blank" class="hover:text-white transition">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
